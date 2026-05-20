@@ -1,0 +1,283 @@
+@charset 'UTF-8';
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --cor1:#B6DBF2;
+    --cor2:#11698C;
+    --cor3:#29A699;
+    --cor4:#3BBFA7;
+    --cor5:#A6847C;
+    --cor6:#000000;
+}
+
+
+
+body{
+    background:linear-gradient(to right top, var(--cor2), var(--cor4));
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.main{
+    width: 700px;
+    height: 500px;
+    position: absolute;
+    background:linear-gradient(45deg, var(--cor6), var(--cor3),var(--cor5));
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    border-radius: 30px;
+    z-index: 1;
+    overflow: hidden;
+    display: flex;
+    gap: 40px;
+    
+
+    animation: main;
+    animation-duration: 8s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    background-size: 200% 200%;
+    animation-direction: alternate;
+
+}
+
+.foto{
+    width: 40%;
+    height: 500px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center, top;
+    background-image: url(fundo-tela-login.jpg);
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.transparent{
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(3px);
+}
+
+.formulario{
+    width: 50%;
+}
+
+h1{
+    text-align: center;
+    font-size: 4em;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background: linear-gradient(to left, var(--cor1), var(--cor4));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    height: 25%;
+}
+
+.input{
+    height: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    
+
+}
+.input > input{
+    width: 80%;
+    height: 25px;
+    border-radius: 10px;
+    border: none;
+    background-color: var(--cor1);
+    color: var(--cor6);
+    outline: none;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    padding: 5px;
+    
+}
+
+
+.input ::placeholder{
+    text-align: center;
+}
+
+.checkbox{
+    width: 80%;
+    height: 25%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+
+}
+
+.checkbox > label{
+    color: var(--cor1);
+}
+
+.checkbox > a{
+    color: var(--cor1);
+    text-decoration: none;
+}
+
+.button{
+    width: 70%;
+    height: 30px;
+    margin: auto;
+
+}
+
+.button > button{
+    width:100%;
+    height: 25px;
+    border-radius: 10px;
+    border: none;
+    background-color: var(--cor1);
+    color: var(--cor5);
+    outline: none;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.button > button:hover{
+    background-color: var(--cor3);
+    color: var(--cor6);
+    cursor: pointer;
+}
+
+
+.item1{
+    width: 100px;
+    height: 100px;
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor3);
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+    animation: item1;
+    animation-duration: 14s;
+    animation-direction: alternate;
+    animation-timing-function: cubic-bezier(.21,1.13,.88,.12);
+    animation-iteration-count: infinite;
+}
+.item2{
+    width: 100px;
+    height: 100px;
+    background-color: var(--cor3);
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+    animation: item2;
+    animation-duration: 16s;
+    animation-direction: alternate;
+    animation-timing-function: cubic-bezier(.21,1.13,.88,.12);
+    animation-iteration-count: infinite;
+}
+.item3{
+    width: 100px;
+    height: 100px;
+    background-color: var(--cor3);
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    
+    animation: item3;
+    animation-duration: 14s;
+    animation-direction: alternate;
+    animation-timing-function: cubic-bezier(.21,1.13,.88,.12);
+    animation-iteration-count: infinite;
+
+}
+.item4{
+    width: 100px;
+    height: 100px;
+    background-color: var(--cor3);
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+    animation: item4;
+    animation-duration: 16s;
+    animation-direction: alternate;
+    animation-timing-function: cubic-bezier(.21,1.13,.88,.12);
+    animation-iteration-count: infinite;
+}
+
+@keyframes item1 {
+    50%{
+        transform: translate(-300px, -100px);
+        background-color:#b6dbf20a;
+        box-shadow: none;
+    }
+    100%{
+        transform: translate(200px,-200px);
+        scale: 3;
+
+    }
+}
+
+@keyframes item2{
+
+    50%{
+        transform: translate(-200px, 100px);
+        background-color:#b6dbf20a;
+        box-shadow: none;
+    }
+    100%{
+        transform: translate(-450px, 200px);
+        scale: 2;
+    }
+}
+
+
+@keyframes item3{
+    50%{
+        transform: translate(300px, -100px);
+        background-color:#b6dbf20a;
+        box-shadow: none;
+    }
+    100%{
+        transform: translate(200px, 200px);
+        scale: 3;
+    }
+}
+
+@keyframes item4{
+    50%{
+        transform: translate(300px, 230px);
+        background-color:#b6dbf20a;
+        box-shadow: none;
+    }
+    100%{
+        transform: translate(-300px, 200px);
+        scale: 2;
+    }
+}
+
+@keyframes main {
+    0%{
+        background-position: 0 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0 50%;
+        transform: translateY(30px);
+    }
+}
